@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ruridev</title>
+<meta name="description" content="Projects by ruridev">
+<link rel="icon" href="avatar.png">
+<style>
+  :root { --bg: #fff; --fg: #1f2328; --muted: #656d76; --line: #d0d7de; --hover: #f6f8fa; }
+  @media (prefers-color-scheme: dark) {
+    :root { --bg: #0d1117; --fg: #e6edf3; --muted: #8d96a0; --line: #30363d; --hover: #161b22; }
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--bg); color: var(--fg);
+    font: 16px/1.5 system-ui, -apple-system, "Segoe UI", sans-serif; }
+  main { max-width: 640px; margin: 0 auto; padding: 48px 16px; }
+  header { display: flex; gap: 16px; align-items: center; margin-bottom: 32px; }
+  header img { width: 64px; height: 64px; border-radius: 50%; }
+  h1 { font-size: 24px; margin: 0; }
+  header p { margin: 0; color: var(--muted); }
+  ul { list-style: none; margin: 0; padding: 0; display: grid; gap: 12px;
+    grid-template-columns: repeat(auto-fill, minmax(140px, 1fr)); }
+  a { display: flex; flex-direction: column; gap: 12px; align-items: center; justify-content: center;
+    aspect-ratio: 1; padding: 16px; border: 1px solid var(--line); border-radius: 8px;
+    color: inherit; text-decoration: none; font-weight: 600; text-align: center; }
+  a:hover, a:focus-visible { background: var(--hover); }
+  img { width: 56px; height: 56px; }
+  h2 { font-size: 14px; color: var(--muted); margin: 32px 0 12px; }
+  ol { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: 8px; }
+  ol li { display: flex; align-items: center; gap: 8px; }
+  ol li + li::before { content: "›"; color: var(--muted); }
+  ol div { border: 1px solid var(--line); border-radius: 8px; padding: 8px 12px; }
+  time { display: block; font-size: 12px; color: var(--muted); }
+  ol span { display: flex; gap: 8px; margin-top: 6px; }
+  ol span img, ol span svg { width: 24px; height: 24px; }
+</style>
+</head>
+<body>
+<main>
+  <header>
+    <img src="avatar.png" alt="">
+    <div>
+      <h1>ruridev</h1>
+      <p>A programmer based in Tokyo.</p>
+    </div>
+  </header>
+  <h2>Timeline</h2>
+  <ol>
+    <li><div><time>Until Sep 2017</time><span>
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/java/java-original.svg" alt="Java" title="Java">
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/spring/spring-original.svg" alt="Spring" title="Spring">
+    </span></div></li>
+    <li><div><time>Oct 2017</time><span>
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/ruby/ruby-original.svg" alt="Ruby" title="Ruby">
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/rails/rails-plain.svg" alt="Rails" title="Rails">
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/typescript/typescript-original.svg" alt="TypeScript" title="TypeScript">
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/react/react-original.svg" alt="React" title="React">
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/amazonwebservices/amazonwebservices-plain-wordmark.svg" alt="AWS" title="AWS">
+    </span></div></li>
+    <li><div><time>Apr 2022</time><span>
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/ruby/ruby-original.svg" alt="Ruby" title="Ruby">
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/rails/rails-plain.svg" alt="Rails" title="Rails">
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/amazonwebservices/amazonwebservices-plain-wordmark.svg" alt="AWS" title="AWS">
+    </span></div></li>
+    <li><div><time>Sep 2023</time><span>
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" role="img" aria-label="System design"><title>System design</title><path d="M3 17a2 2 0 0 1 2 -2h2a2 2 0 0 1 2 2v2a2 2 0 0 1 -2 2h-2a2 2 0 0 1 -2 -2z"/><path d="M15 17a2 2 0 0 1 2 -2h2a2 2 0 0 1 2 2v2a2 2 0 0 1 -2 2h-2a2 2 0 0 1 -2 -2z"/><path d="M9 5a2 2 0 0 1 2 -2h2a2 2 0 0 1 2 2v2a2 2 0 0 1 -2 2h-2a2 2 0 0 1 -2 -2z"/><path d="M6 15v-1a2 2 0 0 1 2 -2h8a2 2 0 0 1 2 2v1"/><path d="M12 9l0 3"/></svg>
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" role="img" aria-label="No-code"><title>No-code</title><path d="M4 7h3a1 1 0 0 0 1 -1v-1a2 2 0 0 1 4 0v1a1 1 0 0 0 1 1h3a1 1 0 0 1 1 1v3a1 1 0 0 0 1 1h1a2 2 0 0 1 0 4h-1a1 1 0 0 0 -1 1v3a1 1 0 0 1 -1 1h-3a1 1 0 0 1 -1 -1v-1a2 2 0 0 0 -4 0v1a1 1 0 0 1 -1 1h-3a1 1 0 0 1 -1 -1v-3a1 1 0 0 1 1 -1h1a2 2 0 0 0 0 -4h-1a1 1 0 0 1 -1 -1v-3a1 1 0 0 1 1 -1"/></svg>
+    </span></div></li>
+    <li><div><time>Apr 2024 – Present</time><span>
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/ruby/ruby-original.svg" alt="Ruby" title="Ruby">
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/rails/rails-plain.svg" alt="Rails" title="Rails">
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/typescript/typescript-original.svg" alt="TypeScript" title="TypeScript">
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/nuxtjs/nuxtjs-original.svg" alt="Nuxt.js" title="Nuxt.js">
+    </span></div></li>
+  </ol>
+  <h2>Toys</h2>
+  <ul>
+    <li><a href="https://github.com/ruridev/docket"><img src="icons/docket.svg" alt="">docket</a></li>
+    <li><a href="https://github.com/ruridev/docket-gits"><img src="icons/docket-gits.svg" alt="">docket-gits</a></li>
+    <li><a href="https://github.com/ruridev/docket-jobs"><img src="icons/docket-jobs.svg" alt="">docket-jobs</a></li>
+  </ul>
+</main>
+</body>
+</html>
